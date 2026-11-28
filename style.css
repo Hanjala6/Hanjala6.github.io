@@ -59,7 +59,7 @@ p{margin:0 0 1em}
 .btn.primary{background:var(--primary);color:var(--primary-ink);border-color:var(--primary)}
 
 .profile{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
-.avatar{position:relative;width:104px;height:104px;border-radius:50%;overflow:hidden;margin-bottom:18px;background:var(--primary);color:var(--primary-ink);display:grid;place-items:center;font:700 1.9rem var(--serif)}
+.avatar{position:relative;width:200px;height:200px;max-width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;margin:0 auto 18px;border:4px solid var(--card);box-shadow:0 0 0 2px var(--accent),var(--shadow);background:var(--primary);color:var(--primary-ink);display:grid;place-items:center;font:700 3rem var(--serif)}
 .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pill{display:inline-block;font-size:.8rem;font-weight:700;color:var(--accent);background:var(--accent-bg);padding:6px 14px;border-radius:999px;margin-bottom:18px}
 .profile dl{margin:0}
